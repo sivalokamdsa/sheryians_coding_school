@@ -1,0 +1,135 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+main {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 30px;
+  background-color: whitesmoke;
+  gap: 20px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: lightseagreen;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+#create-product {
+  cursor: pointer;
+}
+button {
+  padding: 10px 25px;
+  outline: none;
+  background-color: rgb(8, 8, 214);
+  color: white;
+  border-radius: 10px;
+  letter-spacing: 1.5px;
+}
+
+#form {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  background-color: black;
+  opacity: 0.7;
+  display: none;
+  z-index: 1;
+}
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  border-radius: 20px;
+  width: 50%;
+}
+
+.form input {
+  padding: 10px 15px;
+  outline: none;
+  border-radius: 10px;
+}
+
+#form .top {
+  display: flex;
+  justify-content: space-between;
+  width: 50%;
+  color: white;
+  font-size: 40px;
+}
+
+#form .close {
+  color: #a20c0c;
+  cursor: pointer;
+}
+
+.products {
+  /* background-color: lightseagreen; */
+  height: 100%;
+  width: 100%;
+  border-radius: 10px;
+  display: flex;
+  justify-content: flex-start;
+  gap: 10px;
+}
+
+.product-card {
+  padding: 10px;
+  height: 50%;
+  width: 20%;
+  border-radius: 10px;
+  border: 1px solid rgb(172, 172, 172);
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+}
+
+.img {
+  height: 60%;
+  width: 100%;
+}
+.img img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-weight: bold;
+  color: royalblue;
+  margin: 10px 0px;
+}
+.btns {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  /* padding: 20px; */
+}
+.btns button {
+  padding: 10px 25px;
+  background-color: crimson;
+  border-radius: 10px;
+  color: white;
+}

@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+body {
+  background-color: beige;
+  color: crimson;
+}
+
+.nav {
+  color: beige;
+}

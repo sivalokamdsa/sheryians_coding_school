@@ -1,0 +1,31 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+  background-color: black;
+  color: white;
+}
+main {
+  height: 100%;
+  width: 100%;
+  display: grid;
+  /* grid-template-columns: 25% 25% 25% 25%; */
+  /* grid-template-columns: repeat(4, 25%); */
+  /* grid-template-columns: repeat(6, 1fr); */
+  grid-template-columns: 200px minmax(200px, calc(100vw - 600px)) 400px;
+  grid-template-rows: 1fr 1fr;
+}
+
+.box {
+  background-color: crimson;
+  border: 1px solid white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;
+}

@@ -1,0 +1,19 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+.box {
+  background-color: purple;
+  border: 3px solid lightseagreen;
+  border-radius: 10px;
+  padding: 10px;
+  color: white;
+  font-family: cursive;
+}
