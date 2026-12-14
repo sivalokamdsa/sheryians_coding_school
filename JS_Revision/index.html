@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      #course_highlight {
+        transition: all 200ms;
+        background-color: #f2efef;
+      }
+
+      #site-header .menu-item a:hover {
+        background: #f2efef;
+        border-bottom: 3px solid #0b666a;
+        color: green;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Practice</h1>
+    <p id="course_highlight"></p>
+
+    <script>
+      const courses = [
+        "DataScientist",
+        "Graphic Designer",
+        "UI / UX Designer",
+        "Digita Marketer",
+        "Full Stack Python Developer",
+      ];
+      let courses_index = 0;
+      setInterval(() => {
+        if (courses_index == courses.length) courses_index = 0;
+        document.getElementById("course_highlight").innerHTML =
+          courses[courses_index++];
+        console.log(courses_index);
+      }, 2000);
+    </script>
+  </body>
+</html>
+
+http://skillforge.local/wp-content/uploads/2026/12/jithandra.png
+http://skillforge.local/wp-content/uploads/2026/12/2.png
